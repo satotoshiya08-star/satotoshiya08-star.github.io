@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.satotoshiya08_star.scanlabelcatl",
+        "sha256_cert_fingerprints": ["72:A8:E0:5D:DD:7A:11:69:16:2C:43:1A:B9:18:25:60:89:F1:10:FC:45:E3:5B:1D:AE:67:6F:73:96:9A:DE:63"]
+      }
+    }]
